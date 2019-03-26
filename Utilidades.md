@@ -1,7 +1,7 @@
 ## Comandos para la base de datos PostgreSQL:
 
 - Crear usuario:   
-`CREATE USER travelmate WITH password 'tRaV€lMAt€_$tRoNg';`
+`CREATE USER travelmate2 WITH password 'travelmate';`
 - Listar base de datos:   
 `\l`
 - Borrar base de datos:   
@@ -10,7 +10,7 @@
 `SELECT pg_terminate_backend (pg_stat_activity.pid) FROM pg_stat_activity WHERE pg_stat_activity.datname = 'travelmate';`   
 `DROP DATABASE travelmate;`
 - Crear base de datos:   
-`CREATE DATABASE travelmate WITH owner travelmate;`
+`CREATE DATABASE travelmate WITH owner travelmate2;`
 
 ## Comandos para reiniciar y poblar la base de datos:
 
@@ -39,7 +39,7 @@ Al igual que en el primer punto, partimos de una base de datos totalmente limpia
 
 Puesto que lo más normal es que no tengamos "pg_restore" en el path, podremos usarlo directamente desde la carpeta donde esté instalado PostgreSQL, dentro de la carpeta bin.
 
-`pg_restore --host "localhost" --port "5432" --username "postgres" --no-password --dbname "travelmate" --verbose "[URL donde se encuentre el archivo de backup]"`
+`pg_restore --host "localhost" --port "5432" --username "postgres" --dbname "travelmate" --verbose "[URL donde se encuentre el archivo de backup]"`
 
 Nos pedirá una contraseña (será la que le hayamos puesto a Postgre, no a la base de datos).
 
