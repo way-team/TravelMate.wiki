@@ -17,7 +17,7 @@
 Tras haber crear la base de datos limpia (ver comandos de arriba), deberemos importar en la base de datos nuestro archivo de backup "Populate_travelmate".
 Para ello tenemos distintas formas, aquí explicaré dos de ellas (comprobadas en Windows 10 y funcionando).
 
-1- Utilizar PgAdmin:
+### 1- Utilizar PgAdmin:
 Partimos de una base de datos nueva. **¡OJO! IMPORTANTE NO HABER EJECUTADO** `python .\manage.py migrate` previamente, ya que el backup tratará de construir todas las tablas, y dará fallo si se han construido previamente.
 Accedemos a la base de datos dentro del gestor, y hacemos click derecho en ella.    
 
@@ -32,7 +32,7 @@ Si todo sale bien nos saldrá la siguiente pantalla:
 
 ![image](https://user-images.githubusercontent.com/14946011/54973300-94fc6f80-4f8f-11e9-81b3-16dfa87943f7.png)    
 
-2- Utilizar la consola de comandos:
+### 2- Utilizar la consola de comandos:
 Tal y como se ha visto en la última captura, lo que hace PgAdmin es ejecutar un comando. En nuestro caso tendremos que personalizarlo un poco.
 
 Al igual que en el primer punto, partimos de una base de datos totalmente limpia (sin haber migrado nada).
