@@ -46,3 +46,13 @@ Nos pedirá una contraseña (será la que le hayamos puesto a Postgre, no a la b
 ![image](https://user-images.githubusercontent.com/14946011/54973544-a8f4a100-4f90-11e9-9b42-7bb6270dcaba.png)
 
 Y tras ejecutarlo ya tendremos la base de datos lista para usarse.
+
+## Despliegue del Backend:
+1. Hacer push a master de los cambios que se quieran subir.
+2. Estar logeados en la cuenta de Heroku de WayTeam
+2. En el caso de no tener seleccionado el repositorio de backend de Heroku, en la carpeta raiz del proyecto hay que poner:  
+`heroku git:remote -a travel-mate-server`
+3. Estar en la carpeta raíz del proyecto e introducir:  
+`git subtree push --prefix TravelMate-server heroku master`
+
+Con esto, la carpeta TravelMate-server de la rama master del repositorio de Github se desplegará en la rama master de Heroku.
